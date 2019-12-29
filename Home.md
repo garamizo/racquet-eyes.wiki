@@ -7,6 +7,7 @@ This rectify the video for more precise localization
 Resources:
 - [Camera Calibration Toolbox for Matlab](http://www.vision.caltech.edu/bouguetj/calib_doc/htmls/parameters.html)
 - [Projective Camera Model](http://www.imatest.com/docs/projective-camera/)
+- [Calibrate a Fisheye camera](https://medium.com/@kennethjiang/calibrate-fisheye-lens-using-opencv-333b05afa0b0)
 
 ## Background calculation
 Median of 20 images, across all the video
