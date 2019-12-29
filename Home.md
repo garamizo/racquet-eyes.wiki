@@ -4,6 +4,10 @@ Welcome to the racquet-eyes wiki!
 ## Camera calibration
 This rectify the video for more precise localization
 
+Resources:
+- [Camera Calibration Toolbox for Matlab](http://www.vision.caltech.edu/bouguetj/calib_doc/htmls/parameters.html)
+- [Projective Camera Model](http://www.imatest.com/docs/projective-camera/)
+
 ## Background calculation
 Median of 20 images, across all the video
 
